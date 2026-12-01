@@ -7,7 +7,7 @@ class Departement {
         this.nom = nom;
     }
     afficher():void{
-        console.log(this.code + ' - '+this.nom)
+        console.log(this.code + ' - '+this.nom.toUpperCase())
 
     }
         modifierCode(nouveauCode:string):void{
@@ -53,3 +53,10 @@ console.log(departement34.getNom());
 
 console.log(montpellier);
 console.log(montpellier.departement.nom);
+
+
+
+
+    
+
+
